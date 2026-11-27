@@ -1,0 +1,1766 @@
+{
+ "headline": {
+  "transactions": 157224,
+  "customers": 2000,
+  "active_customers": 303,
+  "cards": 6146,
+  "months": 34,
+  "first_date": "2022-01-01",
+  "last_date": "2024-10-31",
+  "median_purchase": 34.26,
+  "total_purchases": 7709827.0
+ },
+ "customers": {
+  "gender": {
+   "Female": 1016,
+   "Male": 984
+  },
+  "age_band": {
+   "18-24": 303,
+   "25-34": 359,
+   "35-44": 349,
+   "45-54": 385,
+   "55-64": 294,
+   "65+": 310
+  },
+  "region": {
+   "Central": 552,
+   "East": 1027,
+   "West": 421
+  },
+  "score_band": {
+   "Fair": 348,
+   "Good": 931,
+   "Poor": 81,
+   "Very good": 640
+  },
+  "debt_bins": {
+   "No debt": 102,
+   "Under 25k": 410,
+   "25-50k": 336,
+   "50-75k": 457,
+   "75-100k": 314,
+   "100-150k": 271,
+   "150k+": 110
+  },
+  "dti_bins": {
+   "No debt": 99,
+   "Under 0.5": 310,
+   "0.5-1": 246,
+   "1-1.5": 411,
+   "1.5-2": 454,
+   "2-3": 400,
+   "3+": 72
+  },
+  "dti_customers": 1992,
+  "median_score": 712.0,
+  "median_income": 40858.0,
+  "median_debt": 58251.0,
+  "share_debt_above_income_pct": 67.1,
+  "debt_share_top10_pct": 27.0,
+  "debt_share_top20_pct": 44.3,
+  "avg_cards_by_age_group": {
+   "18-29": 2.09,
+   "30-44": 2.78,
+   "45-64": 3.41,
+   "65+": 4.38
+  },
+  "avg_score_by_card_count": {
+   "1-2 cards": 692.0,
+   "3-4 cards": 718.0,
+   "5+ cards": 731.0
+  },
+  "score_correlation": {
+   "yearly_income": 0.0,
+   "total_debt": -0.1,
+   "current_age": -0.01,
+   "num_credit_cards": 0.24,
+   "dti": -0.13
+  }
+ },
+ "map_home_cells": {
+  "cells": [
+   {
+    "lat_cell": 41.0,
+    "lon_cell": -74.0,
+    "customers": 91,
+    "cards": 303
+   },
+   {
+    "lat_cell": 34.0,
+    "lon_cell": -118.0,
+    "customers": 82,
+    "cards": 249
+   },
+   {
+    "lat_cell": 42.0,
+    "lon_cell": -88.0,
+    "customers": 56,
+    "cards": 173
+   },
+   {
+    "lat_cell": 39.0,
+    "lon_cell": -77.0,
+    "customers": 44,
+    "cards": 143
+   },
+   {
+    "lat_cell": 33.0,
+    "lon_cell": -97.0,
+    "customers": 39,
+    "cards": 126
+   },
+   {
+    "lat_cell": 38.0,
+    "lon_cell": -122.0,
+    "customers": 33,
+    "cards": 115
+   },
+   {
+    "lat_cell": 26.0,
+    "lon_cell": -80.0,
+    "customers": 30,
+    "cards": 106
+   },
+   {
+    "lat_cell": 40.0,
+    "lon_cell": -75.0,
+    "customers": 37,
+    "cards": 89
+   },
+   {
+    "lat_cell": 30.0,
+    "lon_cell": -95.0,
+    "customers": 28,
+    "cards": 86
+   },
+   {
+    "lat_cell": 33.0,
+    "lon_cell": -117.0,
+    "customers": 27,
+    "cards": 76
+   },
+   {
+    "lat_cell": 41.0,
+    "lon_cell": -82.0,
+    "customers": 25,
+    "cards": 75
+   },
+   {
+    "lat_cell": 42.0,
+    "lon_cell": -83.0,
+    "customers": 19,
+    "cards": 70
+   },
+   {
+    "lat_cell": 34.0,
+    "lon_cell": -117.0,
+    "customers": 17,
+    "cards": 67
+   },
+   {
+    "lat_cell": 42.0,
+    "lon_cell": -71.0,
+    "customers": 29,
+    "cards": 66
+   },
+   {
+    "lat_cell": 45.0,
+    "lon_cell": -93.0,
+    "customers": 16,
+    "cards": 60
+   },
+   {
+    "lat_cell": 41.0,
+    "lon_cell": -73.0,
+    "customers": 18,
+    "cards": 59
+   },
+   {
+    "lat_cell": 34.0,
+    "lon_cell": -84.0,
+    "customers": 23,
+    "cards": 57
+   },
+   {
+    "lat_cell": 28.0,
+    "lon_cell": -81.0,
+    "customers": 18,
+    "cards": 55
+   },
+   {
+    "lat_cell": 35.0,
+    "lon_cell": -81.0,
+    "customers": 18,
+    "cards": 52
+   },
+   {
+    "lat_cell": 40.0,
+    "lon_cell": -86.0,
+    "customers": 14,
+    "cards": 48
+   },
+   {
+    "lat_cell": 39.0,
+    "lon_cell": -121.0,
+    "customers": 16,
+    "cards": 45
+   },
+   {
+    "lat_cell": 38.0,
+    "lon_cell": -121.0,
+    "customers": 13,
+    "cards": 44
+   },
+   {
+    "lat_cell": 40.0,
+    "lon_cell": -83.0,
+    "customers": 16,
+    "cards": 44
+   },
+   {
+    "lat_cell": 37.0,
+    "lon_cell": -122.0,
+    "customers": 13,
+    "cards": 43
+   },
+   {
+    "lat_cell": 40.0,
+    "lon_cell": -76.0,
+    "customers": 13,
+    "cards": 41
+   },
+   {
+    "lat_cell": 36.0,
+    "lon_cell": -87.0,
+    "customers": 10,
+    "cards": 41
+   },
+   {
+    "lat_cell": 21.0,
+    "lon_cell": -158.0,
+    "customers": 8,
+    "cards": 40
+   },
+   {
+    "lat_cell": 35.0,
+    "lon_cell": -90.0,
+    "customers": 14,
+    "cards": 38
+   },
+   {
+    "lat_cell": 30.0,
+    "lon_cell": -91.0,
+    "customers": 10,
+    "cards": 38
+   },
+   {
+    "lat_cell": 40.0,
+    "lon_cell": -105.0,
+    "customers": 13,
+    "cards": 38
+   },
+   {
+    "lat_cell": 48.0,
+    "lon_cell": -122.0,
+    "customers": 14,
+    "cards": 38
+   },
+   {
+    "lat_cell": 35.0,
+    "lon_cell": -79.0,
+    "customers": 10,
+    "cards": 37
+   },
+   {
+    "lat_cell": 40.0,
+    "lon_cell": -74.0,
+    "customers": 10,
+    "cards": 37
+   },
+   {
+    "lat_cell": 41.0,
+    "lon_cell": -81.0,
+    "customers": 10,
+    "cards": 37
+   },
+   {
+    "lat_cell": 47.0,
+    "lon_cell": -122.0,
+    "customers": 11,
+    "cards": 37
+   },
+   {
+    "lat_cell": 43.0,
+    "lon_cell": -71.0,
+    "customers": 12,
+    "cards": 37
+   },
+   {
+    "lat_cell": 36.0,
+    "lon_cell": -79.0,
+    "customers": 10,
+    "cards": 35
+   },
+   {
+    "lat_cell": 31.0,
+    "lon_cell": -98.0,
+    "customers": 9,
+    "cards": 35
+   },
+   {
+    "lat_cell": 43.0,
+    "lon_cell": -83.0,
+    "customers": 10,
+    "cards": 33
+   },
+   {
+    "lat_cell": 39.0,
+    "lon_cell": -95.0,
+    "customers": 9,
+    "cards": 33
+   },
+   {
+    "lat_cell": 42.0,
+    "lon_cell": -73.0,
+    "customers": 12,
+    "cards": 31
+   },
+   {
+    "lat_cell": 43.0,
+    "lon_cell": -86.0,
+    "customers": 10,
+    "cards": 31
+   },
+   {
+    "lat_cell": 43.0,
+    "lon_cell": -79.0,
+    "customers": 12,
+    "cards": 31
+   },
+   {
+    "lat_cell": 34.0,
+    "lon_cell": -85.0,
+    "customers": 12,
+    "cards": 30
+   },
+   {
+    "lat_cell": 27.0,
+    "lon_cell": -82.0,
+    "customers": 9,
+    "cards": 29
+   },
+   {
+    "lat_cell": 36.0,
+    "lon_cell": -80.0,
+    "customers": 7,
+    "cards": 29
+   },
+   {
+    "lat_cell": 32.0,
+    "lon_cell": -111.0,
+    "customers": 7,
+    "cards": 29
+   },
+   {
+    "lat_cell": 39.0,
+    "lon_cell": -90.0,
+    "customers": 11,
+    "cards": 28
+   },
+   {
+    "lat_cell": 27.0,
+    "lon_cell": -83.0,
+    "customers": 7,
+    "cards": 28
+   },
+   {
+    "lat_cell": 28.0,
+    "lon_cell": -82.0,
+    "customers": 10,
+    "cards": 28
+   },
+   {
+    "lat_cell": 33.0,
+    "lon_cell": -112.0,
+    "customers": 9,
+    "cards": 28
+   },
+   {
+    "lat_cell": 41.0,
+    "lon_cell": -75.0,
+    "customers": 7,
+    "cards": 27
+   },
+   {
+    "lat_cell": 35.0,
+    "lon_cell": -98.0,
+    "customers": 6,
+    "cards": 25
+   },
+   {
+    "lat_cell": 38.0,
+    "lon_cell": -86.0,
+    "customers": 8,
+    "cards": 25
+   },
+   {
+    "lat_cell": 38.0,
+    "lon_cell": -85.0,
+    "customers": 7,
+    "cards": 25
+   },
+   {
+    "lat_cell": 28.0,
+    "lon_cell": -83.0,
+    "customers": 10,
+    "cards": 25
+   },
+   {
+    "lat_cell": 43.0,
+    "lon_cell": -88.0,
+    "customers": 8,
+    "cards": 24
+   },
+   {
+    "lat_cell": 35.0,
+    "lon_cell": -82.0,
+    "customers": 9,
+    "cards": 24
+   },
+   {
+    "lat_cell": 30.0,
+    "lon_cell": -82.0,
+    "customers": 10,
+    "cards": 24
+   },
+   {
+    "lat_cell": 38.0,
+    "lon_cell": -97.0,
+    "customers": 7,
+    "cards": 24
+   },
+   {
+    "lat_cell": 36.0,
+    "lon_cell": -82.0,
+    "customers": 9,
+    "cards": 24
+   },
+   {
+    "lat_cell": 43.0,
+    "lon_cell": -76.0,
+    "customers": 7,
+    "cards": 23
+   },
+   {
+    "lat_cell": 40.0,
+    "lon_cell": -77.0,
+    "customers": 8,
+    "cards": 23
+   },
+   {
+    "lat_cell": 39.0,
+    "lon_cell": -85.0,
+    "customers": 7,
+    "cards": 23
+   },
+   {
+    "lat_cell": 32.0,
+    "lon_cell": -106.0,
+    "customers": 6,
+    "cards": 23
+   },
+   {
+    "lat_cell": 29.0,
+    "lon_cell": -98.0,
+    "customers": 10,
+    "cards": 23
+   },
+   {
+    "lat_cell": 30.0,
+    "lon_cell": -90.0,
+    "customers": 7,
+    "cards": 22
+   },
+   {
+    "lat_cell": 36.0,
+    "lon_cell": -83.0,
+    "customers": 7,
+    "cards": 22
+   },
+   {
+    "lat_cell": 41.0,
+    "lon_cell": -80.0,
+    "customers": 8,
+    "cards": 22
+   },
+   {
+    "lat_cell": 42.0,
+    "lon_cell": -84.0,
+    "customers": 8,
+    "cards": 21
+   },
+   {
+    "lat_cell": 42.0,
+    "lon_cell": -74.0,
+    "customers": 5,
+    "cards": 21
+   },
+   {
+    "lat_cell": 42.0,
+    "lon_cell": -72.0,
+    "customers": 9,
+    "cards": 21
+   },
+   {
+    "lat_cell": 40.0,
+    "lon_cell": -80.0,
+    "customers": 8,
+    "cards": 21
+   },
+   {
+    "lat_cell": 43.0,
+    "lon_cell": -89.0,
+    "customers": 6,
+    "cards": 21
+   },
+   {
+    "lat_cell": 38.0,
+    "lon_cell": -84.0,
+    "customers": 6,
+    "cards": 21
+   },
+   {
+    "lat_cell": 32.0,
+    "lon_cell": -95.0,
+    "customers": 6,
+    "cards": 21
+   },
+   {
+    "lat_cell": 36.0,
+    "lon_cell": -81.0,
+    "customers": 8,
+    "cards": 21
+   },
+   {
+    "lat_cell": 34.0,
+    "lon_cell": -112.0,
+    "customers": 10,
+    "cards": 21
+   },
+   {
+    "lat_cell": 35.0,
+    "lon_cell": -107.0,
+    "customers": 8,
+    "cards": 20
+   },
+   {
+    "lat_cell": 34.0,
+    "lon_cell": -87.0,
+    "customers": 7,
+    "cards": 20
+   },
+   {
+    "lat_cell": 46.0,
+    "lon_cell": -123.0,
+    "customers": 9,
+    "cards": 20
+   },
+   {
+    "lat_cell": 30.0,
+    "lon_cell": -87.0,
+    "customers": 6,
+    "cards": 20
+   },
+   {
+    "lat_cell": 32.0,
+    "lon_cell": -90.0,
+    "customers": 5,
+    "cards": 20
+   },
+   {
+    "lat_cell": 38.0,
+    "lon_cell": -123.0,
+    "customers": 5,
+    "cards": 20
+   },
+   {
+    "lat_cell": 44.0,
+    "lon_cell": -88.0,
+    "customers": 6,
+    "cards": 20
+   },
+   {
+    "lat_cell": 29.0,
+    "lon_cell": -81.0,
+    "customers": 7,
+    "cards": 19
+   },
+   {
+    "lat_cell": 35.0,
+    "lon_cell": -92.0,
+    "customers": 7,
+    "cards": 19
+   },
+   {
+    "lat_cell": 27.0,
+    "lon_cell": -80.0,
+    "customers": 5,
+    "cards": 19
+   },
+   {
+    "lat_cell": 31.0,
+    "lon_cell": -88.0,
+    "customers": 7,
+    "cards": 19
+   },
+   {
+    "lat_cell": 36.0,
+    "lon_cell": -115.0,
+    "customers": 8,
+    "cards": 19
+   },
+   {
+    "lat_cell": 42.0,
+    "lon_cell": -94.0,
+    "customers": 7,
+    "cards": 19
+   },
+   {
+    "lat_cell": 45.0,
+    "lon_cell": -123.0,
+    "customers": 6,
+    "cards": 19
+   },
+   {
+    "lat_cell": 39.0,
+    "lon_cell": -87.0,
+    "customers": 5,
+    "cards": 18
+   },
+   {
+    "lat_cell": 37.0,
+    "lon_cell": -120.0,
+    "customers": 6,
+    "cards": 18
+   },
+   {
+    "lat_cell": 43.0,
+    "lon_cell": -74.0,
+    "customers": 8,
+    "cards": 18
+   },
+   {
+    "lat_cell": 41.0,
+    "lon_cell": -85.0,
+    "customers": 6,
+    "cards": 18
+   },
+   {
+    "lat_cell": 40.0,
+    "lon_cell": -84.0,
+    "customers": 6,
+    "cards": 18
+   },
+   {
+    "lat_cell": 39.0,
+    "lon_cell": -76.0,
+    "customers": 8,
+    "cards": 18
+   },
+   {
+    "lat_cell": 36.0,
+    "lon_cell": -78.0,
+    "customers": 5,
+    "cards": 18
+   },
+   {
+    "lat_cell": 35.0,
+    "lon_cell": -85.0,
+    "customers": 7,
+    "cards": 17
+   },
+   {
+    "lat_cell": 44.0,
+    "lon_cell": -89.0,
+    "customers": 5,
+    "cards": 17
+   },
+   {
+    "lat_cell": 42.0,
+    "lon_cell": -89.0,
+    "customers": 7,
+    "cards": 17
+   },
+   {
+    "lat_cell": 32.0,
+    "lon_cell": -86.0,
+    "customers": 5,
+    "cards": 16
+   },
+   {
+    "lat_cell": 36.0,
+    "lon_cell": -84.0,
+    "customers": 5,
+    "cards": 16
+   },
+   {
+    "lat_cell": 38.0,
+    "lon_cell": -82.0,
+    "customers": 6,
+    "cards": 16
+   },
+   {
+    "lat_cell": 39.0,
+    "lon_cell": -75.0,
+    "customers": 6,
+    "cards": 16
+   },
+   {
+    "lat_cell": 38.0,
+    "lon_cell": -77.0,
+    "customers": 6,
+    "cards": 16
+   },
+   {
+    "lat_cell": 39.0,
+    "lon_cell": -89.0,
+    "customers": 5,
+    "cards": 16
+   },
+   {
+    "lat_cell": 43.0,
+    "lon_cell": -75.0,
+    "customers": 5,
+    "cards": 15
+   },
+   {
+    "lat_cell": 35.0,
+    "lon_cell": -97.0,
+    "customers": 6,
+    "cards": 15
+   },
+   {
+    "lat_cell": 34.0,
+    "lon_cell": -86.0,
+    "customers": 5,
+    "cards": 15
+   },
+   {
+    "lat_cell": 26.0,
+    "lon_cell": -98.0,
+    "customers": 5,
+    "cards": 14
+   },
+   {
+    "lat_cell": 33.0,
+    "lon_cell": -84.0,
+    "customers": 5,
+    "cards": 14
+   },
+   {
+    "lat_cell": 41.0,
+    "lon_cell": -84.0,
+    "customers": 5,
+    "cards": 14
+   },
+   {
+    "lat_cell": 42.0,
+    "lon_cell": -87.0,
+    "customers": 5,
+    "cards": 14
+   },
+   {
+    "lat_cell": 36.0,
+    "lon_cell": -96.0,
+    "customers": 5,
+    "cards": 14
+   },
+   {
+    "lat_cell": 44.0,
+    "lon_cell": -70.0,
+    "customers": 5,
+    "cards": 14
+   },
+   {
+    "lat_cell": 29.0,
+    "lon_cell": -95.0,
+    "customers": 7,
+    "cards": 13
+   },
+   {
+    "lat_cell": 34.0,
+    "lon_cell": -119.0,
+    "customers": 6,
+    "cards": 12
+   },
+   {
+    "lat_cell": 29.0,
+    "lon_cell": -82.0,
+    "customers": 6,
+    "cards": 8
+   }
+  ],
+  "customers_shown": 1462,
+  "customers_located": 2000
+ },
+ "spending": {
+  "top_categories": [
+   {
+    "category": "Service Stations",
+    "spend": 649304.0,
+    "transactions": 13466
+   },
+   {
+    "category": "Money Transfer",
+    "spend": 596560.0,
+    "transactions": 7257
+   },
+   {
+    "category": "Grocery Stores, Supermarkets",
+    "spend": 501981.0,
+    "transactions": 18371
+   },
+   {
+    "category": "Miscellaneous Food Stores",
+    "spend": 480549.0,
+    "transactions": 14362
+   },
+   {
+    "category": "Wholesale Clubs",
+    "spend": 471079.0,
+    "transactions": 7573
+   },
+   {
+    "category": "Drug Stores and Pharmacies",
+    "spend": 430487.0,
+    "transactions": 9015
+   },
+   {
+    "category": "Utilities - Electric, Gas, Water, Sanitary",
+    "spend": 357798.0,
+    "transactions": 3082
+   },
+   {
+    "category": "Department Stores",
+    "spend": 337204.0,
+    "transactions": 5938
+   },
+   {
+    "category": "Eating Places and Restaurants",
+    "spend": 316036.0,
+    "transactions": 11673
+   },
+   {
+    "category": "Telecommunication Services",
+    "spend": 313492.0,
+    "transactions": 2813
+   }
+  ],
+  "states": [
+   {
+    "state": "CA",
+    "spend": 926613.0,
+    "transactions": 17576,
+    "error_rate_pct": 1.54
+   },
+   {
+    "state": "TX",
+    "spend": 722295.0,
+    "transactions": 14411,
+    "error_rate_pct": 1.55
+   },
+   {
+    "state": "NY",
+    "spend": 505887.0,
+    "transactions": 9512,
+    "error_rate_pct": 1.66
+   },
+   {
+    "state": "FL",
+    "spend": 283892.0,
+    "transactions": 5443,
+    "error_rate_pct": 2.54
+   },
+   {
+    "state": "NC",
+    "spend": 278433.0,
+    "transactions": 5384,
+    "error_rate_pct": 2.23
+   },
+   {
+    "state": "GA",
+    "spend": 264304.0,
+    "transactions": 5512,
+    "error_rate_pct": 1.48
+   },
+   {
+    "state": "IL",
+    "spend": 240355.0,
+    "transactions": 4851,
+    "error_rate_pct": 1.48
+   },
+   {
+    "state": "PA",
+    "spend": 195139.0,
+    "transactions": 3657,
+    "error_rate_pct": 2.44
+   },
+   {
+    "state": "TN",
+    "spend": 191436.0,
+    "transactions": 4160,
+    "error_rate_pct": 1.57
+   },
+   {
+    "state": "NJ",
+    "spend": 179313.0,
+    "transactions": 3722,
+    "error_rate_pct": 1.42
+   },
+   {
+    "state": "IN",
+    "spend": 166031.0,
+    "transactions": 3767,
+    "error_rate_pct": 1.84
+   },
+   {
+    "state": "OH",
+    "spend": 160237.0,
+    "transactions": 3748,
+    "error_rate_pct": 1.2
+   },
+   {
+    "state": "MI",
+    "spend": 158256.0,
+    "transactions": 3044,
+    "error_rate_pct": 1.47
+   },
+   {
+    "state": "CO",
+    "spend": 150785.0,
+    "transactions": 2494,
+    "error_rate_pct": 1.35
+   },
+   {
+    "state": "NV",
+    "spend": 140747.0,
+    "transactions": 1959,
+    "error_rate_pct": 1.52
+   },
+   {
+    "state": "WA",
+    "spend": 138476.0,
+    "transactions": 2326,
+    "error_rate_pct": 1.8
+   },
+   {
+    "state": "WI",
+    "spend": 130678.0,
+    "transactions": 2565,
+    "error_rate_pct": 1.25
+   },
+   {
+    "state": "SC",
+    "spend": 128969.0,
+    "transactions": 2859,
+    "error_rate_pct": 1.86
+   },
+   {
+    "state": "VA",
+    "spend": 124216.0,
+    "transactions": 2040,
+    "error_rate_pct": 1.28
+   },
+   {
+    "state": "MD",
+    "spend": 115084.0,
+    "transactions": 2226,
+    "error_rate_pct": 1.12
+   },
+   {
+    "state": "IA",
+    "spend": 110127.0,
+    "transactions": 2741,
+    "error_rate_pct": 1.63
+   },
+   {
+    "state": "CT",
+    "spend": 106025.0,
+    "transactions": 1867,
+    "error_rate_pct": 1.66
+   },
+   {
+    "state": "AL",
+    "spend": 90825.0,
+    "transactions": 2085,
+    "error_rate_pct": 1.57
+   },
+   {
+    "state": "KY",
+    "spend": 90742.0,
+    "transactions": 1708,
+    "error_rate_pct": 2.42
+   },
+   {
+    "state": "OK",
+    "spend": 89640.0,
+    "transactions": 1940,
+    "error_rate_pct": 1.4
+   },
+   {
+    "state": "LA",
+    "spend": 87704.0,
+    "transactions": 1716,
+    "error_rate_pct": 3.13
+   },
+   {
+    "state": "AZ",
+    "spend": 85423.0,
+    "transactions": 1874,
+    "error_rate_pct": 1.91
+   },
+   {
+    "state": "MA",
+    "spend": 74100.0,
+    "transactions": 1439,
+    "error_rate_pct": 1.19
+   },
+   {
+    "state": "MN",
+    "spend": 69122.0,
+    "transactions": 995,
+    "error_rate_pct": 0.77
+   },
+   {
+    "state": "MO",
+    "spend": 68317.0,
+    "transactions": 1386,
+    "error_rate_pct": 1.59
+   },
+   {
+    "state": "AR",
+    "spend": 51243.0,
+    "transactions": 1557,
+    "error_rate_pct": 1.83
+   },
+   {
+    "state": "MS",
+    "spend": 50588.0,
+    "transactions": 1468,
+    "error_rate_pct": 1.34
+   },
+   {
+    "state": "NM",
+    "spend": 46656.0,
+    "transactions": 1401,
+    "error_rate_pct": 1.52
+   },
+   {
+    "state": "ME",
+    "spend": 44348.0,
+    "transactions": 834,
+    "error_rate_pct": 1.26
+   },
+   {
+    "state": "SD",
+    "spend": 40309.0,
+    "transactions": 979,
+    "error_rate_pct": 1.38
+   },
+   {
+    "state": "HI",
+    "spend": 37697.0,
+    "transactions": 345,
+    "error_rate_pct": 2.27
+   },
+   {
+    "state": "NH",
+    "spend": 37058.0,
+    "transactions": 869,
+    "error_rate_pct": 0.33
+   },
+   {
+    "state": "OR",
+    "spend": 36259.0,
+    "transactions": 754,
+    "error_rate_pct": 2.02
+   },
+   {
+    "state": "NE",
+    "spend": 21097.0,
+    "transactions": 439,
+    "error_rate_pct": 0.42
+   },
+   {
+    "state": "DC",
+    "spend": 20350.0,
+    "transactions": 371,
+    "error_rate_pct": 1.82
+   },
+   {
+    "state": "WV",
+    "spend": 19502.0,
+    "transactions": 462,
+    "error_rate_pct": 0.6
+   },
+   {
+    "state": "MT",
+    "spend": 17123.0,
+    "transactions": 393,
+    "error_rate_pct": 1.44
+   },
+   {
+    "state": "AK",
+    "spend": 16704.0,
+    "transactions": 76,
+    "error_rate_pct": 0.93
+   },
+   {
+    "state": "DE",
+    "spend": 15323.0,
+    "transactions": 424,
+    "error_rate_pct": 0.88
+   },
+   {
+    "state": "VT",
+    "spend": 13836.0,
+    "transactions": 396,
+    "error_rate_pct": 1.45
+   },
+   {
+    "state": "UT",
+    "spend": 6802.0,
+    "transactions": 205,
+    "error_rate_pct": 1.33
+   },
+   {
+    "state": "KS",
+    "spend": 5371.0,
+    "transactions": 67,
+    "error_rate_pct": 0.0
+   },
+   {
+    "state": "ID",
+    "spend": 2761.0,
+    "transactions": 30,
+    "error_rate_pct": 0.0
+   },
+   {
+    "state": "ND",
+    "spend": 2006.0,
+    "transactions": 35,
+    "error_rate_pct": 0.0
+   },
+   {
+    "state": "RI",
+    "spend": 1186.0,
+    "transactions": 14,
+    "error_rate_pct": 0.0
+   },
+   {
+    "state": "WY",
+    "spend": 1152.0,
+    "transactions": 26,
+    "error_rate_pct": 6.9
+   }
+  ],
+  "card_type_share_pct": {
+   "Debit": 63.6,
+   "Credit": 30.6,
+   "Debit (Prepaid)": 5.8
+  },
+  "channel_share_pct": {
+   "Chip Transaction": 71.3,
+   "Swipe Transaction": 17.4,
+   "Online Transaction": 11.3
+  },
+  "place_counts": {
+   "Abroad": 1185,
+   "Online": 17921,
+   "US": 138118
+  },
+  "median_top_state_share_pct": 92.0,
+  "by_age_group": [
+   {
+    "age_group": "18-29",
+    "customers": 5,
+    "avg_spend": 23561.8,
+    "avg_transactions": 418.8,
+    "avg_cards": 2.0,
+    "reliable": false
+   },
+   {
+    "age_group": "30-44",
+    "customers": 103,
+    "avg_spend": 25954.9,
+    "avg_transactions": 483.4,
+    "avg_cards": 3.3,
+    "reliable": true
+   },
+   {
+    "age_group": "45-64",
+    "customers": 134,
+    "avg_spend": 25204.9,
+    "avg_transactions": 504.0,
+    "avg_cards": 3.8,
+    "reliable": true
+   },
+   {
+    "age_group": "65+",
+    "customers": 61,
+    "avg_spend": 25265.6,
+    "avg_transactions": 485.6,
+    "avg_cards": 4.6,
+    "reliable": true
+   }
+  ],
+  "spend_income_correlation": 0.46
+ },
+ "vip": {
+  "vip_customers": 200,
+  "vip_with_transactions": 36,
+  "vip_steady": 36,
+  "vip_gender": {
+   "Female": 108,
+   "Male": 92
+  },
+  "vip_region": {
+   "Central": 48,
+   "East": 110,
+   "West": 42
+  },
+  "vip_age_group": {
+   "18-29": 36,
+   "30-44": 34,
+   "45-64": 60,
+   "65+": 70
+  },
+  "vip_median_score": 731.0,
+  "vip_median_income": 54068.0,
+  "vip_median_debt": 1580.0,
+  "vip_steady_avg_spend": 33857.0,
+  "rule": "top 10% by yearly income minus total debt; steady = purchases in at least 90% of months"
+ },
+ "limit_candidates": {
+  "active_with_credit_card": 219,
+  "low_use_cutoff_pct": 33.1,
+  "candidates": 50,
+  "median_score": 724.0,
+  "rule": "score 670 or higher and credit card share of purchases in the lowest quarter"
+ },
+ "risk_grid": {
+  "Top": {
+   "Poor": 27,
+   "Fair": 108,
+   "Good": 214,
+   "Very good": 149
+  },
+  "Third": {
+   "Poor": 25,
+   "Fair": 126,
+   "Good": 209,
+   "Very good": 138
+  },
+  "Second": {
+   "Poor": 18,
+   "Fair": 68,
+   "Good": 248,
+   "Very good": 164
+  },
+  "Lowest": {
+   "Poor": 11,
+   "Fair": 45,
+   "Good": 255,
+   "Very good": 187
+  }
+ },
+ "watchlist": {
+  "customers": 135,
+  "share_of_customers_pct": 6.8,
+  "share_of_total_debt_pct": 12.8,
+  "rule": "top quarter by debt to income with a poor or fair credit score",
+  "active_customers": 14
+ },
+ "errors": {
+  "overall_pct": 1.74,
+  "errors": 2738,
+  "type_counts": {
+   "insufficient_balance": 1773,
+   "bad_pin": 395,
+   "technical": 329,
+   "other": 251
+  },
+  "by_channel": [
+   {
+    "use_chip": "Online Transaction",
+    "transactions": 17783,
+    "errors": 445,
+    "error_rate_pct": 2.5
+   },
+   {
+    "use_chip": "Swipe Transaction",
+    "transactions": 27327,
+    "errors": 475,
+    "error_rate_pct": 1.74
+   },
+   {
+    "use_chip": "Chip Transaction",
+    "transactions": 112114,
+    "errors": 1818,
+    "error_rate_pct": 1.62
+   }
+  ],
+  "by_card_type": [
+   {
+    "card_type": "Debit",
+    "transactions": 100027,
+    "errors": 1805,
+    "error_rate_pct": 1.8
+   },
+   {
+    "card_type": "Credit",
+    "transactions": 48072,
+    "errors": 796,
+    "error_rate_pct": 1.66
+   },
+   {
+    "card_type": "Debit (Prepaid)",
+    "transactions": 9125,
+    "errors": 137,
+    "error_rate_pct": 1.5
+   }
+  ],
+  "by_category": [
+   {
+    "category": "Family Clothing Stores",
+    "transactions": 1056,
+    "errors": 36,
+    "error_rate_pct": 3.41
+   },
+   {
+    "category": "Local and Suburban Commuter Transportation",
+    "transactions": 1027,
+    "errors": 32,
+    "error_rate_pct": 3.12
+   },
+   {
+    "category": "Money Transfer",
+    "transactions": 7257,
+    "errors": 226,
+    "error_rate_pct": 3.11
+   },
+   {
+    "category": "Utilities - Electric, Gas, Water, Sanitary",
+    "transactions": 3082,
+    "errors": 75,
+    "error_rate_pct": 2.43
+   },
+   {
+    "category": "Telecommunication Services",
+    "transactions": 2813,
+    "errors": 67,
+    "error_rate_pct": 2.38
+   },
+   {
+    "category": "Tolls and Bridge Fees",
+    "transactions": 8242,
+    "errors": 195,
+    "error_rate_pct": 2.37
+   },
+   {
+    "category": "Department Stores",
+    "transactions": 5938,
+    "errors": 140,
+    "error_rate_pct": 2.36
+   },
+   {
+    "category": "Wholesale Clubs",
+    "transactions": 7573,
+    "errors": 177,
+    "error_rate_pct": 2.34
+   }
+  ],
+  "by_state": [
+   {
+    "merchant_state": "LA",
+    "transactions": 1787,
+    "errors": 56,
+    "error_rate_pct": 3.13
+   },
+   {
+    "merchant_state": "FL",
+    "transactions": 5708,
+    "errors": 145,
+    "error_rate_pct": 2.54
+   },
+   {
+    "merchant_state": "PA",
+    "transactions": 3974,
+    "errors": 97,
+    "error_rate_pct": 2.44
+   },
+   {
+    "merchant_state": "KY",
+    "transactions": 1778,
+    "errors": 43,
+    "error_rate_pct": 2.42
+   },
+   {
+    "merchant_state": "NC",
+    "transactions": 5737,
+    "errors": 128,
+    "error_rate_pct": 2.23
+   },
+   {
+    "merchant_state": "OR",
+    "transactions": 792,
+    "errors": 16,
+    "error_rate_pct": 2.02
+   },
+   {
+    "merchant_state": "AZ",
+    "transactions": 1936,
+    "errors": 37,
+    "error_rate_pct": 1.91
+   },
+   {
+    "merchant_state": "SC",
+    "transactions": 3166,
+    "errors": 59,
+    "error_rate_pct": 1.86
+   }
+  ],
+  "by_month": [
+   {
+    "month": "2022-01",
+    "transactions": 4642,
+    "errors": 92,
+    "error_rate_pct": 1.98
+   },
+   {
+    "month": "2022-02",
+    "transactions": 4234,
+    "errors": 73,
+    "error_rate_pct": 1.72
+   },
+   {
+    "month": "2022-03",
+    "transactions": 4699,
+    "errors": 88,
+    "error_rate_pct": 1.87
+   },
+   {
+    "month": "2022-04",
+    "transactions": 4590,
+    "errors": 85,
+    "error_rate_pct": 1.85
+   },
+   {
+    "month": "2022-05",
+    "transactions": 4761,
+    "errors": 81,
+    "error_rate_pct": 1.7
+   },
+   {
+    "month": "2022-06",
+    "transactions": 4669,
+    "errors": 85,
+    "error_rate_pct": 1.82
+   },
+   {
+    "month": "2022-07",
+    "transactions": 4656,
+    "errors": 91,
+    "error_rate_pct": 1.95
+   },
+   {
+    "month": "2022-08",
+    "transactions": 4797,
+    "errors": 92,
+    "error_rate_pct": 1.92
+   },
+   {
+    "month": "2022-09",
+    "transactions": 4577,
+    "errors": 62,
+    "error_rate_pct": 1.35
+   },
+   {
+    "month": "2022-10",
+    "transactions": 4653,
+    "errors": 75,
+    "error_rate_pct": 1.61
+   },
+   {
+    "month": "2022-11",
+    "transactions": 4620,
+    "errors": 82,
+    "error_rate_pct": 1.77
+   },
+   {
+    "month": "2022-12",
+    "transactions": 4672,
+    "errors": 96,
+    "error_rate_pct": 2.05
+   },
+   {
+    "month": "2023-01",
+    "transactions": 4684,
+    "errors": 77,
+    "error_rate_pct": 1.64
+   },
+   {
+    "month": "2023-02",
+    "transactions": 4272,
+    "errors": 80,
+    "error_rate_pct": 1.87
+   },
+   {
+    "month": "2023-03",
+    "transactions": 4701,
+    "errors": 69,
+    "error_rate_pct": 1.47
+   },
+   {
+    "month": "2023-04",
+    "transactions": 4709,
+    "errors": 81,
+    "error_rate_pct": 1.72
+   },
+   {
+    "month": "2023-05",
+    "transactions": 4758,
+    "errors": 75,
+    "error_rate_pct": 1.58
+   },
+   {
+    "month": "2023-06",
+    "transactions": 4413,
+    "errors": 70,
+    "error_rate_pct": 1.59
+   },
+   {
+    "month": "2023-07",
+    "transactions": 4855,
+    "errors": 77,
+    "error_rate_pct": 1.59
+   },
+   {
+    "month": "2023-08",
+    "transactions": 4733,
+    "errors": 70,
+    "error_rate_pct": 1.48
+   },
+   {
+    "month": "2023-09",
+    "transactions": 4579,
+    "errors": 82,
+    "error_rate_pct": 1.79
+   },
+   {
+    "month": "2023-10",
+    "transactions": 4619,
+    "errors": 78,
+    "error_rate_pct": 1.69
+   },
+   {
+    "month": "2023-11",
+    "transactions": 4507,
+    "errors": 77,
+    "error_rate_pct": 1.71
+   },
+   {
+    "month": "2023-12",
+    "transactions": 4677,
+    "errors": 78,
+    "error_rate_pct": 1.67
+   },
+   {
+    "month": "2024-01",
+    "transactions": 4689,
+    "errors": 82,
+    "error_rate_pct": 1.75
+   },
+   {
+    "month": "2024-02",
+    "transactions": 4235,
+    "errors": 81,
+    "error_rate_pct": 1.91
+   },
+   {
+    "month": "2024-03",
+    "transactions": 4566,
+    "errors": 74,
+    "error_rate_pct": 1.62
+   },
+   {
+    "month": "2024-04",
+    "transactions": 4553,
+    "errors": 97,
+    "error_rate_pct": 2.13
+   },
+   {
+    "month": "2024-05",
+    "transactions": 4699,
+    "errors": 77,
+    "error_rate_pct": 1.64
+   },
+   {
+    "month": "2024-06",
+    "transactions": 4644,
+    "errors": 82,
+    "error_rate_pct": 1.77
+   },
+   {
+    "month": "2024-07",
+    "transactions": 4730,
+    "errors": 81,
+    "error_rate_pct": 1.71
+   },
+   {
+    "month": "2024-08",
+    "transactions": 4731,
+    "errors": 88,
+    "error_rate_pct": 1.86
+   },
+   {
+    "month": "2024-09",
+    "transactions": 4567,
+    "errors": 78,
+    "error_rate_pct": 1.71
+   },
+   {
+    "month": "2024-10",
+    "transactions": 4733,
+    "errors": 82,
+    "error_rate_pct": 1.73
+   }
+  ],
+  "bad_pin_by_channel": {
+   "Chip Transaction": 293,
+   "Swipe Transaction": 102
+  }
+ },
+ "stretched_vs_errors": {
+  "by_dti_tier": [
+   {
+    "dti_tier": "Lowest",
+    "customers": 96,
+    "transactions": 50777,
+    "errors": 870,
+    "balance_errors": 563,
+    "error_rate_pct": 1.71,
+    "balance_error_rate_pct": 1.11
+   },
+   {
+    "dti_tier": "Second",
+    "customers": 74,
+    "transactions": 40663,
+    "errors": 737,
+    "balance_errors": 469,
+    "error_rate_pct": 1.81,
+    "balance_error_rate_pct": 1.15
+   },
+   {
+    "dti_tier": "Third",
+    "customers": 60,
+    "transactions": 30664,
+    "errors": 569,
+    "balance_errors": 372,
+    "error_rate_pct": 1.86,
+    "balance_error_rate_pct": 1.21
+   },
+   {
+    "dti_tier": "Top",
+    "customers": 73,
+    "transactions": 35120,
+    "errors": 562,
+    "balance_errors": 369,
+    "error_rate_pct": 1.6,
+    "balance_error_rate_pct": 1.05
+   }
+  ],
+  "by_score_band": [
+   {
+    "score_band": "Fair",
+    "customers": 44,
+    "transactions": 21121,
+    "errors": 340,
+    "balance_errors": 213,
+    "error_rate_pct": 1.61,
+    "balance_error_rate_pct": 1.01
+   },
+   {
+    "score_band": "Good",
+    "customers": 158,
+    "transactions": 83493,
+    "errors": 1396,
+    "balance_errors": 887,
+    "error_rate_pct": 1.67,
+    "balance_error_rate_pct": 1.06
+   },
+   {
+    "score_band": "Poor",
+    "customers": 5,
+    "transactions": 1836,
+    "errors": 28,
+    "balance_errors": 15,
+    "error_rate_pct": 1.53,
+    "balance_error_rate_pct": 0.82
+   },
+   {
+    "score_band": "Very good",
+    "customers": 96,
+    "transactions": 50774,
+    "errors": 974,
+    "balance_errors": 658,
+    "error_rate_pct": 1.92,
+    "balance_error_rate_pct": 1.3
+   }
+  ],
+  "note": "active customers only; Poor score band has 5 customers"
+ },
+ "credit_limit_errors": [
+  {
+   "limit_band": "Lowest limits",
+   "transactions": 12384,
+   "insufficient": 140,
+   "rate_pct": 1.13
+  },
+  {
+   "limit_band": "Second",
+   "transactions": 11912,
+   "insufficient": 160,
+   "rate_pct": 1.34
+  },
+  {
+   "limit_band": "Third",
+   "transactions": 12048,
+   "insufficient": 139,
+   "rate_pct": 1.15
+  },
+  {
+   "limit_band": "Highest limits",
+   "transactions": 11728,
+   "insufficient": 165,
+   "rate_pct": 1.41
+  }
+ ],
+ "flags": {
+  "p99_amount": 327.0,
+  "large_over_1000": 122,
+  "ten_times_own_median_and_500": 417,
+  "different_state_within_15_min": 31,
+  "any_flag": 446,
+  "customers_flagged": 191,
+  "top_categories_large": {
+   "Leather Goods": 12,
+   "Tools, Parts, Supplies Manufacturing": 12,
+   "Steel Products Manufacturing": 10,
+   "Travel Agencies": 10,
+   "Steelworks": 9
+  },
+  "note": "Flags are rules, not confirmed fraud: the data has no fraud labels."
+ }
+}

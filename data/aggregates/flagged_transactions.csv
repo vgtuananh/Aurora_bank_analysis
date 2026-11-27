@@ -1,0 +1,447 @@
+transaction_id,customer_id,date,amount,category,flag_large,flag_vs_own,flag_fast_travel
+23138728,469,2024-06-22 06:38:00,1238.66,Floor Covering Stores,True,True,False
+23694517,401,2024-10-17 15:12:00,588.33,Legal Services and Attorneys,False,True,False
+23361721,469,2024-08-08 05:25:00,723.7,Upholstery and Drapery Stores,False,True,False
+23147014,261,2024-06-23 17:44:00,1207.74,Steelworks,True,True,False
+23319608,141,2024-07-30 06:53:00,1048.05,Upholstery and Drapery Stores,True,True,False
+23529476,472,2024-09-12 13:15:00,1268.4,Hospitals,True,True,False
+23477893,287,2024-09-01 13:41:00,736.19,"Brick, Stone, and Related Materials",False,True,False
+23415504,278,2024-08-19 10:53:00,1911.54,"Tools, Parts, Supplies Manufacturing",True,True,False
+23208207,395,2024-07-06 15:34:00,583.73,"Insurance Sales, Underwriting",False,True,False
+23191457,236,2024-07-03 08:39:00,578.62,"Tools, Parts, Supplies Manufacturing",False,True,False
+23633558,52,2024-10-04 14:44:00,1316.72,Hospitals,True,True,False
+22958109,73,2024-05-14 16:57:00,661.72,Upholstery and Drapery Stores,False,True,False
+23024266,198,2024-05-28 20:59:00,973.1,"Tools, Parts, Supplies Manufacturing",False,True,False
+23067216,222,2024-06-07 01:12:00,779.62,Miscellaneous Metal Fabrication,False,True,False
+23465188,79,2024-08-29 21:46:00,682.02,Steel Products Manufacturing,False,True,False
+23403242,146,2024-08-16 17:34:00,1286.25,Steelworks,True,True,False
+23492555,494,2024-09-04 17:05:00,597.06,"Furniture, Home Furnishings, and Equipment Stores",False,True,False
+22969003,433,2024-05-17 07:49:00,505.16,Legal Services and Attorneys,False,True,False
+23281587,273,2024-07-22 07:12:00,656.96,Legal Services and Attorneys,False,True,False
+23124584,273,2024-06-19 07:11:00,515.95,Legal Services and Attorneys,False,True,False
+23379715,462,2024-08-11 16:21:00,611.49,"Furniture, Home Furnishings, and Equipment Stores",False,True,False
+23204360,116,2024-07-05 20:08:00,794.37,Steel Products Manufacturing,False,True,False
+23548253,133,2024-09-16 11:42:00,1140.2,Steelworks,True,True,False
+23228023,391,2024-07-10 22:16:00,847.36,Steelworks,False,True,False
+23586676,222,2024-09-24 14:54:00,1475.95,Legal Services and Attorneys,True,True,False
+23436577,200,2024-08-23 18:53:00,572.02,Hospitals,False,True,False
+22958766,231,2024-05-14 20:44:00,703.75,Steelworks,False,True,False
+23742251,379,2024-10-27 16:48:00,680.02,Hospitals,False,True,False
+23325619,140,2024-07-31 12:46:00,901.78,"Tools, Parts, Supplies Manufacturing",False,True,False
+23562798,300,2024-09-19 14:25:00,935.33,"Tools, Parts, Supplies Manufacturing",False,True,False
+23397678,414,2024-08-15 14:57:00,1149.6,"Tools, Parts, Supplies Manufacturing",True,True,False
+23326744,236,2024-07-31 16:29:00,640.36,Passenger Railways,False,True,False
+23477509,120,2024-09-01 12:35:00,899.57,Leather Goods,False,True,False
+22911488,57,2024-05-04 19:17:00,581.05,Legal Services and Attorneys,False,True,False
+23214930,430,2024-07-08 06:49:00,643.77,"Bolt, Nut, Screw, Rivet Manufacturing",False,True,False
+23678095,371,2024-10-14 06:03:00,908.67,Towing Services,False,True,False
+23557540,13,2024-09-18 13:20:00,608.84,"Brick, Stone, and Related Materials",False,True,False
+23199864,391,2024-07-04 23:52:00,1014.27,Floor Covering Stores,True,True,False
+23476865,227,2024-09-01 10:42:00,1065.34,Steel Products Manufacturing,True,True,False
+23585366,300,2024-09-24 10:37:00,522.33,Automotive Parts and Accessories Stores,False,True,False
+22977737,162,2024-05-18 22:42:00,851.19,Miscellaneous Metals,False,True,False
+23533108,451,2024-09-13 09:43:00,16.15,Laundry Services,False,False,True
+23459073,345,2024-08-28 15:43:00,1112.62,Steel Drums and Barrels,True,True,False
+23638753,350,2024-10-05 16:10:00,680.3,Department Stores,False,True,False
+23705020,469,2024-10-19 18:03:00,956.37,Leather Goods,False,True,False
+23146262,401,2024-06-23 14:56:00,506.76,Legal Services and Attorneys,False,True,False
+23539877,229,2024-09-14 15:21:00,1075.33,Wholesale Clubs,True,True,False
+23525242,293,2024-09-11 15:34:00,536.94,Automotive Service Shops,False,True,False
+23300816,37,2024-07-26 08:41:00,836.75,"Tools, Parts, Supplies Manufacturing",False,True,False
+23639934,371,2024-10-05 23:07:00,554.53,"Betting (including Lottery Tickets, Casinos)",False,True,False
+23471046,247,2024-08-31 07:33:00,1411.37,Steelworks,True,True,False
+23432520,137,2024-08-23 03:22:00,525.56,Hospitals,False,True,False
+23423526,430,2024-08-21 06:40:00,842.58,Steel Products Manufacturing,False,True,False
+23067883,366,2024-06-07 07:25:00,916.42,"Brick, Stone, and Related Materials",False,True,False
+22982837,247,2024-05-20 06:02:00,1173.58,"Brick, Stone, and Related Materials",True,True,False
+22952683,369,2024-05-13 13:21:00,1096.93,Legal Services and Attorneys,True,True,False
+23717829,465,2024-10-22 14:04:00,725.85,Coated and Laminated Products,False,True,False
+23506380,116,2024-09-07 14:04:00,580.34,"Furniture, Home Furnishings, and Equipment Stores",False,True,False
+23496122,74,2024-09-05 12:48:00,909.4,"Furniture, Home Furnishings, and Equipment Stores",False,True,False
+23364197,149,2024-08-08 13:33:00,1062.52,"Insurance Sales, Underwriting",True,True,False
+23102482,480,2024-06-14 12:28:00,1285.35,"Insurance Sales, Underwriting",True,True,False
+23378318,480,2024-08-11 11:55:00,862.6,"Insurance Sales, Underwriting",False,True,False
+23155336,141,2024-06-25 14:11:00,1058.96,Travel Agencies,True,True,False
+23732327,227,2024-10-25 15:21:00,1085.48,Travel Agencies,True,True,False
+23199430,33,2024-07-04 20:45:00,511.61,Travel Agencies,False,True,False
+22987453,329,2024-05-21 03:43:00,992.5,Travel Agencies,False,True,False
+23326184,79,2024-07-31 14:30:00,706.74,Travel Agencies,False,True,False
+23707217,149,2024-10-20 09:32:00,1290.93,Travel Agencies,True,True,False
+23711421,237,2024-10-21 07:51:00,943.01,Airlines,False,True,False
+23693411,414,2024-10-17 11:51:00,1567.69,Airlines,True,True,False
+23599340,419,2024-09-27 10:56:00,858.82,Airlines,False,True,False
+23552765,346,2024-09-17 11:42:00,628.33,Airlines,False,True,False
+23308728,401,2024-07-27 18:38:00,684.61,Airlines,False,True,False
+23209774,278,2024-07-07 04:28:00,851.65,Airlines,False,True,False
+22769180,236,2024-04-04 16:27:00,569.25,Railroad Freight,False,True,False
+21956867,149,2023-10-14 14:33:00,559.6,Telecommunication Services,False,True,False
+22480255,149,2024-02-02 13:56:00,1131.67,"Insurance Sales, Underwriting",True,True,False
+22225924,149,2023-12-10 15:54:00,582.41,Towing Services,False,True,False
+22832670,480,2024-04-18 08:45:00,977.24,"Furniture, Home Furnishings, and Equipment Stores",False,True,False
+22439535,329,2024-01-24 22:19:00,1297.67,Pottery and Ceramics,True,True,False
+22155527,261,2023-11-25 16:06:00,1082.16,Steelworks,True,True,False
+21975968,343,2023-10-18 16:51:00,614.27,"Tools, Parts, Supplies Manufacturing",False,True,False
+21892064,149,2023-09-30 17:53:00,1010.86,Upholstery and Drapery Stores,True,True,False
+21875803,64,2023-09-27 12:28:00,1033.79,Upholstery and Drapery Stores,True,True,False
+21672299,64,2023-08-15 11:36:00,847.48,Upholstery and Drapery Stores,False,True,False
+21668911,64,2023-08-14 16:16:00,788.55,Upholstery and Drapery Stores,False,True,False
+21642232,343,2023-08-09 02:41:00,562.03,Upholstery and Drapery Stores,False,True,False
+21971456,0,2023-10-17 18:40:00,508.02,Wholesale Clubs,False,True,False
+22322496,371,2023-12-31 06:04:00,791.97,Automotive Service Shops,False,True,False
+22480614,278,2024-02-02 14:58:00,872.91,"Insurance Sales, Underwriting",False,True,False
+22505467,20,2024-02-07 22:08:00,737.61,Steelworks,False,True,False
+22105018,278,2023-11-15 07:23:00,1069.46,"Furniture, Home Furnishings, and Equipment Stores",True,True,False
+22081854,236,2023-11-10 07:28:00,557.82,"Lighting, Fixtures, Electrical Supplies",False,True,False
+22574046,236,2024-02-22 11:40:00,1136.64,"Furniture, Home Furnishings, and Equipment Stores",True,True,False
+22334480,113,2024-01-02 16:05:00,664.34,Automotive Parts and Accessories Stores,False,True,False
+21600012,278,2023-07-31 02:57:00,1822.89,"Bolt, Nut, Screw, Rivet Manufacturing",True,True,False
+22037644,134,2023-10-31 18:27:00,984.75,Legal Services and Attorneys,False,True,False
+21925012,134,2023-10-07 18:31:00,878.94,Legal Services and Attorneys,False,True,False
+22074383,474,2023-11-08 14:01:00,730.25,Department Stores,False,True,False
+22515879,460,2024-02-10 07:07:00,1118.37,"Tools, Parts, Supplies Manufacturing",True,True,False
+22230281,73,2023-12-11 16:06:00,1248.2,Upholstery and Drapery Stores,True,True,False
+21806862,61,2023-09-12 17:51:00,1292.99,"Tools, Parts, Supplies Manufacturing",True,True,False
+21623234,61,2023-08-04 20:35:00,665.44,"Insurance Sales, Underwriting",False,True,False
+22475330,322,2024-02-01 13:29:00,925.68,"Brick, Stone, and Related Materials",False,True,False
+22387452,222,2024-01-13 19:06:00,746.83,"Brick, Stone, and Related Materials",False,True,False
+22420187,322,2024-01-20 17:16:00,798.1,Steel Products Manufacturing,False,True,False
+22188270,79,2023-12-02 14:50:00,640.29,Upholstery and Drapery Stores,False,True,False
+22172880,16,2023-11-29 12:18:00,923.81,Steelworks,False,True,False
+22055508,497,2023-11-04 12:46:00,524.6,Miscellaneous Metals,False,True,False
+22019209,246,2023-10-27 18:39:00,1283.12,Miscellaneous Metals,True,True,True
+21759319,89,2023-09-02 14:36:00,650.2,"Tools, Parts, Supplies Manufacturing",False,True,False
+22859501,162,2024-04-23 18:17:00,947.78,Leather Goods,False,True,False
+22463066,216,2024-01-29 21:40:00,512.55,"Brick, Stone, and Related Materials",False,True,False
+21979952,461,2023-10-19 13:42:00,574.91,"Furniture, Home Furnishings, and Equipment Stores",False,True,False
+21899810,162,2023-10-02 14:36:00,28.96,Laundry Services,False,False,True
+22627093,164,2024-03-05 16:07:00,1625.49,Miscellaneous Metals,True,True,False
+22032604,154,2023-10-30 17:54:00,35.07,Gardening Supplies,False,False,True
+21649614,474,2023-08-10 13:24:00,999.43,"Bolt, Nut, Screw, Rivet Manufacturing",False,True,False
+22505396,116,2024-02-07 21:39:00,562.96,Passenger Railways,False,True,False
+21758573,449,2023-09-02 12:25:00,760.01,Steel Products Manufacturing,False,True,False
+21958561,79,2023-10-14 23:20:00,500.0,Computer Network Services,False,True,False
+22415207,349,2024-01-19 16:35:00,573.74,"Tools, Parts, Supplies Manufacturing",False,True,False
+22432236,236,2024-01-23 12:22:00,669.81,"Lodging - Hotels, Motels, Resorts",False,True,False
+22479847,385,2024-02-02 12:45:00,761.1,Leather Goods,False,True,False
+22589298,478,2024-02-25 13:56:00,1198.74,Pottery and Ceramics,True,True,False
+21925192,196,2023-10-07 19:39:00,927.92,Leather Goods,False,True,False
+21977001,69,2023-10-19 00:33:00,500.0,Ship Chandlers,False,True,False
+22078825,100,2023-11-09 12:46:00,1465.02,"Tools, Parts, Supplies Manufacturing",True,True,False
+21802662,100,2023-09-11 21:52:00,993.9,Steel Products Manufacturing,False,True,False
+22313197,394,2023-12-29 06:35:00,725.49,Leather Goods,False,True,False
+21955183,348,2023-10-14 09:29:00,635.85,"Brick, Stone, and Related Materials",False,True,False
+22751624,379,2024-03-31 21:46:00,658.22,"Brick, Stone, and Related Materials",False,True,False
+22585063,335,2024-02-24 16:11:00,837.72,Leather Goods,False,True,False
+22424980,22,2024-01-21 16:51:00,644.75,"Tools, Parts, Supplies Manufacturing",False,True,False
+21966410,474,2023-10-16 18:13:00,1195.93,Coated and Laminated Products,True,True,False
+22194471,153,2023-12-04 06:02:00,674.06,Miscellaneous Metals,False,True,False
+22262830,437,2023-12-18 14:33:00,1248.91,Leather Goods,True,True,True
+21828571,11,2023-09-17 11:17:00,1384.51,Leather Goods,True,True,False
+21593783,497,2023-07-29 14:45:00,1196.21,Leather Goods,True,True,False
+21737876,178,2023-08-29 08:45:00,549.07,Automotive Body Repair Shops,False,True,False
+21698904,260,2023-08-20 23:09:00,569.83,Leather Goods,False,True,False
+22845954,328,2024-04-20 21:49:00,1068.37,Leather Goods,True,True,False
+22358578,227,2024-01-07 15:42:00,1101.18,"Tools, Parts, Supplies Manufacturing",True,True,False
+22742665,0,2024-03-30 06:45:00,535.73,Steelworks,False,True,False
+22218002,153,2023-12-08 22:58:00,687.13,Leather Goods,False,True,False
+21926040,428,2023-10-08 06:12:00,551.41,Steel Products Manufacturing,False,True,False
+21717855,428,2023-08-24 21:42:00,683.38,Steel Products Manufacturing,False,True,False
+22447443,386,2024-01-26 14:08:00,619.15,Pottery and Ceramics,False,True,False
+21929190,377,2023-10-08 17:26:00,657.69,Pottery and Ceramics,False,True,False
+21837811,119,2023-09-19 11:09:00,220.22,"Utilities - Electric, Gas, Water, Sanitary",False,False,True
+22693862,362,2024-03-19 16:37:00,111.37,Wholesale Clubs,False,False,True
+22677849,227,2024-03-16 11:23:00,540.86,Department Stores,False,True,False
+22268186,346,2023-12-19 15:59:00,1269.92,Department Stores,True,True,False
+22832132,34,2024-04-18 07:18:00,604.52,Legal Services and Attorneys,False,True,False
+22457696,237,2024-01-28 15:48:00,1100.01,"Tools, Parts, Supplies Manufacturing",True,True,False
+22267891,401,2023-12-19 14:57:00,532.54,Legal Services and Attorneys,False,True,False
+22034238,34,2023-10-31 07:19:00,570.74,Legal Services and Attorneys,False,True,False
+22049368,480,2023-11-03 08:45:00,1829.35,"Furniture, Home Furnishings, and Equipment Stores",True,True,False
+22104687,104,2023-11-15 06:17:00,665.16,"Tools, Parts, Supplies Manufacturing",False,True,False
+22565083,490,2024-02-20 14:30:00,23.42,Drinking Places (Alcoholic Beverages),False,False,True
+22834311,247,2024-04-18 13:45:00,1503.02,"Bolt, Nut, Screw, Rivet Manufacturing",True,True,False
+22632060,408,2024-03-06 18:57:00,44.65,Eating Places and Restaurants,False,False,True
+22430135,115,2024-01-22 21:31:00,748.18,"Insurance Sales, Underwriting",False,True,False
+22359755,115,2024-01-07 22:01:00,1498.41,Leather Goods,True,True,False
+22350455,115,2024-01-06 05:44:00,1466.76,Leather Goods,True,True,False
+21955918,46,2023-10-14 11:42:00,1197.85,Steel Products Manufacturing,True,True,False
+21595444,115,2023-07-29 22:50:00,699.27,Semiconductors and Related Devices,False,True,False
+21593364,455,2023-07-29 13:21:00,946.59,Upholstery and Drapery Stores,False,True,False
+22836271,371,2024-04-18 23:29:00,778.85,"Betting (including Lottery Tickets, Casinos)",False,True,False
+21699358,366,2023-08-21 06:47:00,23.92,Taxicabs and Limousines,False,False,True
+21844683,162,2023-09-20 18:06:00,821.75,Steel Products Manufacturing,False,True,False
+21836444,274,2023-09-19 07:07:00,561.16,"Insurance Sales, Underwriting",False,True,False
+22668763,369,2024-03-14 13:08:00,808.21,Legal Services and Attorneys,False,True,False
+22645251,150,2024-03-09 13:01:00,864.21,Upholstery and Drapery Stores,False,True,False
+22285066,247,2023-12-23 08:46:00,882.08,Steel Products Manufacturing,False,True,False
+22211669,123,2023-12-07 15:03:00,986.02,Miscellaneous Metals,False,True,False
+22168427,247,2023-11-28 13:26:00,1623.8,Leather Goods,True,True,False
+22047664,230,2023-11-02 19:56:00,614.61,Steel Products Manufacturing,False,True,False
+21663669,335,2023-08-13 13:13:00,1002.28,Miscellaneous Fabricated Metal Products,True,True,False
+22811642,494,2024-04-13 15:56:00,983.44,"Tools, Parts, Supplies Manufacturing",False,True,False
+22693227,169,2024-03-19 14:39:00,521.62,Department Stores,False,True,False
+21961546,395,2023-10-15 15:40:00,529.22,"Insurance Sales, Underwriting",False,True,False
+22092481,480,2023-11-12 11:38:00,944.58,"Insurance Sales, Underwriting",False,True,False
+22162853,480,2023-11-27 11:36:00,989.54,"Insurance Sales, Underwriting",False,True,False
+22085768,115,2023-11-10 21:36:00,695.48,"Insurance Sales, Underwriting",False,True,False
+22713157,60,2024-03-23 16:44:00,757.2,Travel Agencies,False,True,False
+22165972,120,2023-11-28 06:10:00,1023.59,Travel Agencies,True,True,False
+21693476,237,2023-08-19 16:47:00,911.4,Travel Agencies,False,True,False
+22024166,227,2023-10-28 19:18:00,1098.52,Travel Agencies,True,True,False
+21721733,212,2023-08-25 16:13:00,946.69,Travel Agencies,False,True,False
+21720929,419,2023-08-25 13:32:00,1039.33,Travel Agencies,True,True,False
+22095052,371,2023-11-12 23:15:00,736.94,"Athletic Fields, Commercial Sports",False,True,False
+22538510,371,2024-02-14 23:09:00,719.5,"Athletic Fields, Commercial Sports",False,True,False
+22500651,371,2024-02-06 23:28:00,800.07,"Athletic Fields, Commercial Sports",False,True,False
+22175337,371,2023-11-29 23:22:00,708.65,"Athletic Fields, Commercial Sports",False,True,False
+22740826,134,2024-03-29 15:32:00,816.78,Airlines,False,True,False
+22718888,470,2024-03-24 22:31:00,604.99,Airlines,False,True,False
+22685644,354,2024-03-18 01:33:00,826.25,Airlines,False,True,False
+22559666,397,2024-02-19 10:44:00,529.98,Airlines,False,True,False
+22512642,57,2024-02-09 11:57:00,917.91,Airlines,False,True,False
+22444423,496,2024-01-25 22:49:00,632.81,Airlines,False,True,False
+22420181,27,2024-01-20 17:13:00,660.81,Airlines,False,True,False
+21689515,134,2023-08-18 22:19:00,922.82,Airlines,False,True,False
+21939553,207,2023-10-11 02:57:00,1133.45,Cruise Lines,True,True,False
+20573963,157,2022-12-25 12:56:00,81.66,Ship Chandlers,False,False,True
+21011230,103,2023-03-28 10:52:00,62.85,Ship Chandlers,False,False,True
+21531447,236,2023-07-16 14:12:00,598.06,Computer Network Services,False,True,False
+20708496,323,2023-01-22 21:25:00,60.0,Service Stations,False,False,True
+20310778,53,2022-10-30 18:25:00,877.5,"Bolt, Nut, Screw, Rivet Manufacturing",False,True,False
+21182448,34,2023-05-03 13:52:00,757.94,Miscellaneous Metals,False,True,False
+21082855,96,2023-04-12 12:38:00,1159.52,Pottery and Ceramics,True,True,False
+21039043,96,2023-04-03 09:40:00,1475.04,"Tools, Parts, Supplies Manufacturing",True,True,False
+20901056,249,2023-03-04 19:06:00,647.89,"Tools, Parts, Supplies Manufacturing",False,True,False
+20737468,149,2023-01-28 23:05:00,898.02,"Brick, Stone, and Related Materials",False,True,False
+20504700,329,2022-12-10 17:54:00,611.64,Steel Products Manufacturing,False,True,False
+20336421,220,2022-11-05 07:34:00,557.49,"Insurance Sales, Underwriting",False,True,False
+21271448,34,2023-05-22 14:35:00,763.4,Department Stores,False,True,False
+20613197,68,2023-01-02 16:49:00,40.0,Money Transfer,False,False,True
+20360457,233,2022-11-10 09:31:00,31.11,Wholesale Clubs,False,False,True
+21545844,408,2023-07-19 14:44:00,542.97,Automotive Service Shops,False,True,False
+21481356,199,2023-07-06 00:44:00,1117.42,"Tools, Parts, Supplies Manufacturing",True,True,False
+21166749,234,2023-04-30 07:31:00,705.72,Pottery and Ceramics,False,True,False
+20285586,278,2022-10-25 11:37:00,940.58,Passenger Railways,False,True,False
+20285869,490,2022-10-25 12:23:00,720.46,Legal Services and Attorneys,False,True,False
+20546111,490,2022-12-19 13:48:00,35.55,Drinking Places (Alcoholic Beverages),False,False,True
+20921095,395,2023-03-09 07:52:00,736.21,Steel Products Manufacturing,False,True,False
+21270136,348,2023-05-22 10:13:00,124.24,Department Stores,False,False,True
+21516507,460,2023-07-13 11:42:00,701.4,Department Stores,False,True,False
+20414481,58,2022-11-21 15:52:00,601.69,Department Stores,False,True,False
+21414808,160,2023-06-21 22:42:00,656.25,Pottery and Ceramics,False,True,False
+20618812,92,2023-01-03 21:29:00,772.75,"Tools, Parts, Supplies Manufacturing",False,True,False
+20343139,428,2022-11-06 15:47:00,595.14,"Furniture, Home Furnishings, and Equipment Stores",False,True,False
+21433004,364,2023-06-25 18:31:00,571.47,Steel Products Manufacturing,False,True,False
+20991501,122,2023-03-24 07:15:00,787.65,Upholstery and Drapery Stores,False,True,False
+20962005,230,2023-03-17 18:55:00,673.32,Automotive Body Repair Shops,False,True,False
+20960964,39,2023-03-17 14:44:00,546.99,Legal Services and Attorneys,False,True,False
+21308997,127,2023-05-30 13:54:00,836.36,"Brick, Stone, and Related Materials",False,True,False
+20863163,147,2023-02-24 18:23:00,744.3,Pottery and Ceramics,False,True,False
+21179410,27,2023-05-02 22:34:00,557.11,Steelworks,False,True,False
+20837549,197,2023-02-19 11:53:00,713.65,Miscellaneous Metals,False,True,False
+20416797,267,2022-11-22 08:20:00,711.78,Steelworks,False,True,False
+21160429,98,2023-04-28 17:35:00,1428.29,"Brick, Stone, and Related Materials",True,True,False
+20951297,24,2023-03-15 14:12:00,542.51,Hospitals,False,True,False
+20871525,246,2023-02-26 14:42:00,1739.45,Electronics Stores,True,True,False
+20844305,121,2023-02-20 22:37:00,590.7,Passenger Railways,False,True,False
+21546343,437,2023-07-19 16:16:00,1233.83,Upholstery and Drapery Stores,True,True,False
+21371132,476,2023-06-12 17:55:00,596.38,Hospitals,False,True,False
+20799927,437,2023-02-11 10:11:00,1079.76,Miscellaneous Metals,True,True,False
+20701782,0,2023-01-21 12:05:00,819.18,Coated and Laminated Products,False,True,False
+21174186,57,2023-05-01 19:18:00,600.93,Legal Services and Attorneys,False,True,False
+20867594,321,2023-02-25 16:17:00,530.14,Leather Goods,False,True,False
+21294815,357,2023-05-27 12:17:00,569.63,"Brick, Stone, and Related Materials",False,True,False
+21427519,122,2023-06-24 14:10:00,880.33,Steel Products Manufacturing,False,True,False
+21268875,371,2023-05-21 23:54:00,696.45,"Betting (including Lottery Tickets, Casinos)",False,True,False
+21214604,371,2023-05-10 11:19:00,1254.03,Legal Services and Attorneys,True,True,False
+20965512,377,2023-03-18 13:55:00,812.66,Miscellaneous Metals,False,True,False
+21459985,198,2023-07-01 12:03:00,1218.95,Leather Goods,True,True,False
+20886762,379,2023-03-01 19:52:00,698.75,Upholstery and Drapery Stores,False,True,False
+20708896,127,2023-01-23 02:44:00,1086.69,Leather Goods,True,True,False
+21412606,438,2023-06-21 12:48:00,613.82,Miscellaneous Metals,False,True,False
+20893023,438,2023-03-03 08:17:00,591.28,Steel Products Manufacturing,False,True,False
+20651592,39,2023-01-10 20:19:00,748.41,Miscellaneous Metals,False,True,False
+21441956,100,2023-06-27 16:22:00,1051.23,Pottery and Ceramics,True,True,False
+21196646,328,2023-05-06 12:51:00,1096.91,Pottery and Ceramics,True,True,False
+21420969,140,2023-06-23 09:04:00,500.0,Industrial Equipment and Supplies,False,True,False
+20788466,256,2023-02-08 21:37:00,1457.85,Steel Products Manufacturing,True,True,False
+20404683,236,2022-11-19 14:23:00,582.67,Passenger Railways,False,True,False
+21338084,476,2023-06-05 17:28:00,611.18,Hospitals,False,True,False
+20752858,138,2023-02-01 10:32:00,1411.76,"Tools, Parts, Supplies Manufacturing",True,True,False
+21230308,478,2023-05-13 14:56:00,1342.82,"Brick, Stone, and Related Materials",True,True,False
+21077041,402,2023-04-11 10:05:00,713.68,Pottery and Ceramics,False,True,False
+20539512,385,2022-12-18 08:12:00,835.09,Steelworks,False,True,False
+20333638,123,2022-11-04 13:29:00,905.57,Steelworks,False,True,False
+21312674,478,2023-05-31 10:07:00,897.31,Miscellaneous Metals,False,True,False
+21555787,222,2023-07-21 14:57:00,1701.39,Legal Services and Attorneys,True,True,False
+21467778,433,2023-07-03 08:03:00,521.32,Legal Services and Attorneys,False,True,False
+21111377,441,2023-04-18 13:01:00,875.48,"Brick, Stone, and Related Materials",False,True,False
+20328678,460,2022-11-03 13:07:00,771.7,Pottery and Ceramics,False,True,False
+20662268,235,2023-01-13 07:29:00,1080.84,Legal Services and Attorneys,True,True,False
+21428282,165,2023-06-24 16:39:00,1056.3,Steel Products Manufacturing,True,True,False
+21038201,62,2023-04-03 06:24:00,562.22,Steel Products Manufacturing,False,True,False
+20716282,165,2023-01-24 14:03:00,1142.6,Steel Products Manufacturing,True,True,False
+20393673,237,2022-11-17 09:11:00,907.92,Pottery and Ceramics,False,True,False
+21335050,34,2023-06-05 07:05:00,657.71,Legal Services and Attorneys,False,True,False
+21290977,213,2023-05-26 15:20:00,509.01,Towing Services,False,True,False
+21230573,287,2023-05-13 15:46:00,604.85,Pottery and Ceramics,False,True,False
+20294774,236,2022-10-27 10:17:00,1508.2,Steel Products Manufacturing,True,True,False
+21088468,22,2023-04-13 14:53:00,581.85,Wholesale Clubs,False,True,False
+20849347,371,2023-02-21 22:52:00,865.02,"Betting (including Lottery Tickets, Casinos)",False,True,False
+20708749,371,2023-01-22 23:08:00,525.2,"Betting (including Lottery Tickets, Casinos)",False,True,False
+20609904,371,2023-01-01 23:57:00,913.69,"Betting (including Lottery Tickets, Casinos)",False,True,False
+20462914,369,2022-12-01 20:45:00,690.33,Railroad Freight,False,True,False
+20757756,300,2023-02-02 10:41:00,500.89,Towing Services,False,True,False
+20633478,421,2023-01-07 01:27:00,1033.35,Hospitals,True,True,False
+21385801,246,2023-06-15 17:15:00,1058.46,"Insurance Sales, Underwriting",True,True,False
+21041731,247,2023-04-03 19:49:00,1316.57,Steelworks,True,True,False
+20943320,416,2023-03-13 21:59:00,930.12,Steelworks,False,True,False
+20936290,240,2023-03-12 11:00:00,698.32,Hospitals,False,True,False
+20720260,278,2023-01-25 11:27:00,1473.37,Floor Covering Stores,True,True,False
+20354619,437,2022-11-09 06:29:00,1140.89,Steel Products Manufacturing,True,True,False
+20360813,73,2022-11-10 10:36:00,923.23,Pottery and Ceramics,False,True,False
+21424788,115,2023-06-24 05:17:00,512.52,Gardening Supplies,False,True,False
+21009561,236,2023-03-28 04:50:00,516.61,"Lodging - Hotels, Motels, Resorts",False,True,False
+20727509,376,2023-01-26 20:16:00,569.01,"Insurance Sales, Underwriting",False,True,False
+20437660,357,2022-11-26 13:53:00,630.04,"Insurance Sales, Underwriting",False,True,False
+21518271,335,2023-07-13 17:31:00,740.33,Travel Agencies,False,True,False
+21466385,104,2023-07-02 19:11:00,692.13,Travel Agencies,False,True,False
+21027772,20,2023-03-31 17:01:00,661.02,Travel Agencies,False,True,False
+21437978,73,2023-06-26 21:10:00,1053.09,Travel Agencies,True,True,False
+21319896,120,2023-06-01 18:36:00,1228.4,Travel Agencies,True,True,False
+20953006,491,2023-03-15 22:34:00,591.1,Travel Agencies,False,True,False
+21306226,246,2023-05-30 03:39:00,758.76,Travel Agencies,False,True,False
+21123294,98,2023-04-20 22:54:00,1214.78,Travel Agencies,True,True,False
+21312172,379,2023-05-31 08:44:00,570.77,Airlines,False,True,False
+20863565,395,2023-02-24 21:02:00,904.29,Airlines,False,True,False
+20567949,467,2022-12-24 08:18:00,535.52,Airlines,False,True,False
+21011939,274,2023-03-28 12:57:00,528.66,"Furniture, Home Furnishings, and Equipment Stores",False,True,False
+20717845,219,2023-01-24 20:50:00,1242.75,Cruise Lines,True,True,False
+19243988,236,2022-03-19 02:24:00,563.43,Miscellaneous Machinery and Parts Manufacturing,False,True,False
+19153580,236,2022-02-27 19:26:00,538.06,Miscellaneous Machinery and Parts Manufacturing,False,True,False
+19369211,490,2022-04-14 14:56:00,181.02,"Recreational Sports, Clubs",False,False,True
+20215913,401,2022-10-10 14:34:00,570.32,Legal Services and Attorneys,False,True,False
+19924820,173,2022-08-09 22:14:00,704.83,Steel Drums and Barrels,False,True,False
+19572536,425,2022-05-27 13:59:00,542.64,Automotive Body Repair Shops,False,True,False
+19558183,149,2022-05-24 14:58:00,813.03,"Brick, Stone, and Related Materials",False,True,False
+19486203,220,2022-05-09 11:53:00,797.37,Steelworks,False,True,False
+19068005,401,2022-02-09 14:34:00,517.86,Legal Services and Attorneys,False,True,False
+20004288,346,2022-08-26 15:52:00,1087.58,Wholesale Clubs,True,True,False
+19853117,68,2022-07-25 17:11:00,86.09,"Grocery Stores, Supermarkets",False,False,True
+19161043,227,2022-03-01 11:25:00,51.07,"Grocery Stores, Supermarkets",False,False,True
+19015516,383,2022-01-29 12:08:00,140.0,Money Transfer,False,False,True
+19909468,335,2022-08-06 15:24:00,-81.0,Service Stations,False,False,True
+19884452,350,2022-08-01 11:34:00,951.83,Wholesale Clubs,False,True,False
+19197557,197,2022-03-09 08:01:00,1.7,Book Stores,False,False,True
+19738992,73,2022-07-01 14:49:00,601.13,Automotive Service Shops,False,True,False
+19608095,371,2022-06-04 06:27:00,610.67,Automotive Service Shops,False,True,False
+19182895,371,2022-03-06 06:05:00,613.74,Automotive Service Shops,False,True,False
+19601352,161,2022-06-02 15:55:00,504.05,Steel Products Manufacturing,False,True,False
+19567536,278,2022-05-26 13:17:00,657.24,Department Stores,False,True,False
+19467411,403,2022-05-05 11:10:00,1121.8,Steelworks,True,True,False
+19303190,213,2022-03-31 15:22:00,742.36,Department Stores,False,True,False
+19255479,199,2022-03-21 14:28:00,994.16,Miscellaneous Metals,False,True,False
+19145002,141,2022-02-25 20:13:00,968.47,"Brick, Stone, and Related Materials",False,True,False
+19049609,488,2022-02-05 17:00:00,876.18,Upholstery and Drapery Stores,False,True,False
+20094839,470,2022-09-14 21:29:00,673.51,Steel Products Manufacturing,False,True,False
+20106460,37,2022-09-17 11:04:00,517.57,Legal Services and Attorneys,False,True,False
+20037944,487,2022-09-02 18:20:00,797.51,Floor Covering Stores,False,True,False
+19890516,52,2022-08-02 15:09:00,1196.77,Hospitals,True,True,False
+19879205,116,2022-07-31 10:18:00,1265.09,Steelworks,True,True,False
+19733021,235,2022-06-30 11:30:00,662.63,Leather Goods,False,True,False
+19596311,52,2022-06-01 15:05:00,1132.02,Hospitals,True,True,False
+19535034,52,2022-05-19 15:17:00,1198.45,Hospitals,True,True,False
+19469808,52,2022-05-05 20:15:00,673.91,"Insurance Sales, Underwriting",False,True,False
+19138633,46,2022-02-24 13:43:00,1279.22,Leather Goods,True,True,False
+19079454,371,2022-02-11 23:08:00,679.93,"Recreational Sports, Clubs",False,True,False
+19328079,145,2022-04-05 23:09:00,200.46,Miscellaneous Metalwork,False,False,True
+19615648,176,2022-06-05 18:13:00,1005.64,Steel Products Manufacturing,True,True,False
+19642397,98,2022-06-11 11:19:00,1783.38,Steel Products Manufacturing,True,True,False
+20178529,48,2022-10-02 16:55:00,548.52,"Tools, Parts, Supplies Manufacturing",False,True,False
+19475217,359,2022-05-06 23:46:00,406.0,Railroad Freight,False,False,True
+19605582,177,2022-06-03 13:41:00,1159.88,Fabricated Structural Metal Products,True,True,False
+19601164,461,2022-06-02 15:17:00,734.74,Steelworks,False,True,False
+19157723,135,2022-02-28 15:54:00,1292.22,Pottery and Ceramics,True,True,False
+20058220,273,2022-09-07 07:25:00,628.37,Legal Services and Attorneys,False,True,False
+19996438,273,2022-08-25 07:05:00,656.91,Legal Services and Attorneys,False,True,False
+19035113,222,2022-02-02 14:57:00,1852.46,Legal Services and Attorneys,True,True,False
+19710313,176,2022-06-25 15:55:00,1035.79,Upholstery and Drapery Stores,True,True,False
+19431923,391,2022-04-27 20:20:00,742.23,"Tools, Parts, Supplies Manufacturing",False,True,False
+19906248,11,2022-08-05 21:04:00,1452.3,"Tools, Parts, Supplies Manufacturing",True,True,False
+19853334,11,2022-07-25 18:36:00,89.74,Semiconductors and Related Devices,False,False,True
+19621417,100,2022-06-07 02:02:00,1092.24,Steel Products Manufacturing,True,True,False
+20128547,63,2022-09-22 04:45:00,875.45,Hospitals,False,True,False
+19500914,394,2022-05-12 12:43:00,818.38,"Tools, Parts, Supplies Manufacturing",False,True,False
+19455285,300,2022-05-02 19:51:00,877.46,"Tools, Parts, Supplies Manufacturing",False,True,False
+19371774,300,2022-04-15 08:25:00,909.13,Miscellaneous Metals,False,True,False
+19202151,63,2022-03-10 07:18:00,912.66,Pottery and Ceramics,False,True,False
+19088878,4,2022-02-14 06:53:00,754.72,Antique Shops,False,True,False
+19422600,483,2022-04-25 21:57:00,528.51,Passenger Railways,False,True,False
+19076084,250,2022-02-11 09:37:00,527.98,Miscellaneous Metals,False,True,False
+19102631,371,2022-02-16 23:21:00,745.5,"Betting (including Lottery Tickets, Casinos)",False,True,False
+20264222,458,2022-10-20 20:04:00,1223.9,Upholstery and Drapery Stores,True,True,False
+19955149,421,2022-08-16 11:17:00,545.51,Steel Products Manufacturing,False,True,False
+19515880,17,2022-05-15 17:24:00,1166.17,Leather Goods,True,True,False
+20097523,267,2022-09-15 12:28:00,741.04,Miscellaneous Metals,False,True,False
+19608137,267,2022-06-04 06:40:00,647.74,Steelworks,False,True,False
+20039640,379,2022-09-03 08:32:00,799.55,Towing Services,False,True,False
+19367229,100,2022-04-14 08:56:00,1378.32,Steel Drums and Barrels,True,True,False
+19708951,110,2022-06-25 11:22:00,717.33,Leather Goods,False,True,False
+20062559,0,2022-09-08 05:55:00,594.2,"Tools, Parts, Supplies Manufacturing",False,True,False
+19057470,39,2022-02-07 12:17:00,1364.38,Hospitals,True,True,False
+19124880,162,2022-02-21 16:49:00,1041.12,Miscellaneous Metals,True,True,False
+19498327,14,2022-05-11 22:37:00,726.17,Steelworks,False,True,False
+19933609,286,2022-08-11 16:42:00,839.58,Upholstery and Drapery Stores,False,True,False
+19345906,89,2022-04-09 16:30:00,738.37,Leather Goods,False,True,False
+19506559,233,2022-05-13 15:12:00,1017.4,Upholstery and Drapery Stores,True,True,False
+20130842,477,2022-09-22 12:34:00,542.35,Towing Services,False,True,False
+19793240,53,2022-07-13 06:58:00,609.91,Floor Covering Stores,False,True,False
+19773076,1,2022-07-08 16:45:00,-282.0,Passenger Railways,False,False,True
+19737753,480,2022-07-01 11:15:00,1754.44,Miscellaneous Metals,True,True,False
+19316152,361,2022-04-03 13:06:00,691.77,Hospitals,False,True,False
+19906934,236,2022-08-06 06:21:00,1450.2,Leather Goods,True,True,False
+19924683,104,2022-08-09 21:15:00,726.92,Miscellaneous Metals,False,True,False
+19241476,115,2022-03-18 12:46:00,908.64,Automotive Service Shops,False,True,False
+19819687,455,2022-07-18 15:46:00,1011.21,Antique Shops,True,True,False
+20149201,442,2022-09-26 12:44:00,661.21,Department Stores,False,True,False
+19382643,244,2022-04-17 14:30:00,556.76,Steelworks,False,True,False
+19703025,1,2022-06-24 06:59:00,512.66,Miscellaneous Metals,False,True,False
+20234514,394,2022-10-14 12:47:00,976.47,Leather Goods,False,True,False
+19536523,414,2022-05-19 23:16:00,1393.22,Steelworks,True,True,False
+19495344,394,2022-05-11 10:27:00,850.1,"Brick, Stone, and Related Materials",False,True,False
+19735108,178,2022-06-30 19:04:00,-332.0,Semiconductors and Related Devices,False,False,True
+19183494,274,2022-03-06 08:29:00,500.1,"Insurance Sales, Underwriting",False,True,False
+19628617,303,2022-06-08 12:21:00,810.13,Legal Services and Attorneys,False,True,False
+20163873,369,2022-09-29 13:20:00,784.35,Legal Services and Attorneys,False,True,False
+19806250,246,2022-07-15 17:07:00,1148.17,"Insurance Sales, Underwriting",True,True,False
+20166232,293,2022-09-30 06:00:00,988.54,Upholstery and Drapery Stores,False,True,False
+19434551,442,2022-04-28 11:37:00,1067.3,"Tools, Parts, Supplies Manufacturing",True,True,False
+19986088,28,2022-08-22 23:13:00,676.19,Miscellaneous Metals,False,True,False
+19224315,332,2022-03-14 20:38:00,515.21,Steel Products Manufacturing,False,True,False
+19826388,4,2022-07-20 06:37:00,541.75,Music Stores - Musical Instruments,False,True,False
+19569488,497,2022-05-26 22:31:00,1234.37,Floor Covering Stores,True,True,False
+19380758,98,2022-04-17 07:59:00,745.89,Floor Covering Stores,False,True,False
+20080774,335,2022-09-11 22:25:00,584.36,"Insurance Sales, Underwriting",False,True,False
+19308722,246,2022-04-01 17:20:00,1106.9,"Insurance Sales, Underwriting",True,True,False
+19745817,274,2022-07-03 08:10:00,576.07,"Insurance Sales, Underwriting",False,True,False
+19935502,140,2022-08-12 07:45:00,894.88,Travel Agencies,False,True,False
+19608760,116,2022-06-04 09:16:00,637.06,Travel Agencies,False,True,False
+19071603,236,2022-02-10 10:35:00,1418.0,Travel Agencies,True,True,False
+20222094,141,2022-10-11 20:13:00,886.8,Airlines,False,True,False
+20107438,100,2022-09-17 14:28:00,772.1,Airlines,False,True,False
+19869946,96,2022-07-29 08:54:00,1142.98,Airlines,True,True,False
+19693208,458,2022-06-22 06:59:00,1048.14,Airlines,True,True,False
+19587704,34,2022-05-30 20:32:00,1054.99,Airlines,True,True,False
+19470315,370,2022-05-06 01:02:00,780.71,Airlines,False,True,False
+19400634,469,2022-04-21 09:52:00,678.65,Airlines,False,True,False
+19246283,98,2022-03-19 14:06:00,1287.37,Airlines,True,True,False
+19146929,350,2022-02-26 10:42:00,1250.03,Airlines,True,True,False
+20197179,346,2022-10-06 13:44:00,539.28,Department Stores,False,True,False
+18904869,137,2022-01-05 20:39:00,118.58,Computer Network Services,False,False,True
+18983169,153,2022-01-22 13:58:00,641.55,"Brick, Stone, and Related Materials",False,True,False
+18954181,394,2022-01-16 12:59:00,15.25,Eating Places and Restaurants,False,False,True
+18935601,5,2022-01-12 12:19:00,1550.5,Upholstery and Drapery Stores,True,True,False
+18917159,222,2022-01-08 13:11:00,751.18,Automotive Parts and Accessories Stores,False,True,False
+18953988,460,2022-01-16 12:23:00,641.62,Gardening Supplies,False,True,False
+18956121,206,2022-01-16 21:10:00,506.3,"Utilities - Electric, Gas, Water, Sanitary",False,True,False
+18981271,128,2022-01-22 07:17:00,190.36,Welding Repair,False,False,True
