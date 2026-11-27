@@ -102,4 +102,5 @@ Python (pandas), SQL (SQLite), JavaScript and D3. I used Claude, an AI assistant
 ## About me
 
 Vuong Tuan Anh. I am looking for data analyst roles in Vietnam and Australia.
-Contact: [add your LinkedIn or email here]
+Contact: vgtuananh.04@gmail.com
+
